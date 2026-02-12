@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomegranate Paradise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="#">Pomegranate Paradise</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Taste the Ruby Jewel of Fruits</h2>
+            <p>Fresh, organic, and bursting with flavor. Our pomegranates are hand-picked for perfection.</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1541344999736-83eca272f6fc?fm=jpg&q=60&w=500" alt="Fresh Pomegranate">
+                    <h3>Fresh Pomegranates (Kg)</h3>
+                    <p class="price">$5.99</p>
+                    <button class="add-to-cart" data-product="Fresh Pomegranates">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1574709755254-fcd942d09d5a?fm=jpg&q=60&w=500" alt="Organic Pomegranate Juice">
+                    <h3>Organic Pomegranate Juice</h3>
+                    <p class="price">$8.50</p>
+                    <button class="add-to-cart" data-product="Pomegranate Juice">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1654648742474-7f22ca616d0b?fm=jpg&q=60&w=500" alt="Pomegranate Seeds">
+                    <h3>Pomegranate Seeds (Pack)</h3>
+                    <p class="price">$4.25</p>
+                    <button class="add-to-cart" data-product="Pomegranate Seeds">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At Pomegranate Paradise, we are passionate about bringing the finest pomegranates from our orchards to your table. We believe in sustainable farming and delivering only the highest quality produce.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Pomegranate Paradise. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
